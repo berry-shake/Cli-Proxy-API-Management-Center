@@ -287,9 +287,7 @@ export interface PluginQuotaState extends AntigravityQuotaState {
   summary: PluginQuotaMetric[];
 }
 
-export interface GoogleUltraQuotaState extends AntigravityQuotaState {
-  modelErrors?: string[];
-}
+export type GoogleUltraQuotaState = AntigravityQuotaState;
 
 export interface CodexQuotaWindow {
   id: string;
